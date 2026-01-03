@@ -1,0 +1,138 @@
+You are a senior full-stack developer and professional UI/UX designer.
+
+Build a VERY BEAUTIFUL, MODERN, and ATTRACTIVE Hotel Management System web application with a luxury hotel theme.
+
+The application MUST be fully functional, database-connected, and runnable locally after downloading from Replit.
+
+────────────────────────────────────
+TECH STACK
+────────────────────────────────────
+Frontend:
+- React (Vite or CRA)
+- Modern dashboard UI
+- Responsive design
+- Sidebar navigation
+- Animations and hover effects
+
+Backend:
+- Node.js
+- Express.js
+- MongoDB with Mongoose
+- JWT authentication
+- Password hashing (bcrypt)
+
+Database:
+- MongoDB (local or MongoDB Atlas)
+
+────────────────────────────────────
+AUTHENTICATION (FIRST PRIORITY)
+────────────────────────────────────
+1. Signup Page
+   - Name
+   - Email
+   - Password (hashed)
+   - Role (Admin, Receptionist, Restaurant Staff, Event Manager)
+
+2. Login Page
+   - Email
+   - Password
+   - JWT-based authentication
+   - Protected routes
+
+3. Only authenticated users can access the dashboard
+
+────────────────────────────────────
+DASHBOARD UI
+────────────────────────────────────
+- Beautiful sidebar layout
+- Hotel-themed color palette (luxury & professional)
+- Cards showing:
+  - Total rooms
+  - Active bookings
+  - Restaurant orders
+  - Upcoming events
+- Charts for occupancy and bookings
+- Mobile responsive
+
+────────────────────────────────────
+CORE MODULES (MULTI-MODULE ARCHITECTURE)
+────────────────────────────────────
+
+1. HOTEL MANAGEMENT MODULE
+   - Guest registration
+   - Room management (add, update, delete)
+   - Room booking
+   - Check-in / check-out
+   - Housekeeping status
+   - Room availability view
+
+2. RESTAURANT MANAGEMENT MODULE
+   - Table reservations
+   - Menu management
+   - Order placement
+   - Billing system
+   - Payment status
+
+3. EVENT MANAGEMENT MODULE
+   - Banquet hall bookings
+   - Conference events
+   - Wedding events
+   - Event schedules & pricing
+
+────────────────────────────────────
+DATABASE DESIGN (MONGODB)
+────────────────────────────────────
+- users
+- rooms
+- bookings
+- restaurantOrders
+- menuItems
+- events
+- payments
+
+Use proper Mongoose schemas with validation and relations.
+
+────────────────────────────────────
+PROJECT STRUCTURE
+────────────────────────────────────
+/backend
+  /models
+  /routes
+  /controllers
+  /middleware
+  server.js
+  .env
+/frontend
+  /src
+  /components
+  /pages
+  /services
+  /assets
+  main.jsx
+README.md
+
+────────────────────────────────────
+IMPORTANT RULES
+────────────────────────────────────
+- No fake UI or mock data only
+- Real MongoDB integration
+- Clean, commented code
+- Seed sample data
+- Environment variables supported
+- No paid services
+- Must run locally with simple commands
+
+────────────────────────────────────
+DELIVERABLE
+────────────────────────────────────
+- Full working application
+- Beautiful professional UI
+- Login & Signup fully connected to database
+- Clear README with local run instructions
+
+START WITH:
+1) Authentication (Login / Signup)
+2) Dashboard layout
+3) Hotel module
+4) Restaurant module
+5) Event module
